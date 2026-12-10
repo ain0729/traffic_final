@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 import seaborn as sns
 import pandas as pd
-P=Path(__file__).resolve().parent; F=P/'results'/'figures'; F.mkdir(parents=True,exist_ok=True)
+ROOT=Path(__file__).resolve().parent.parent; P=ROOT/'data'; F=ROOT/'results'/'figures'; F.mkdir(parents=True,exist_ok=True)
 sns.set_theme(style='whitegrid'); fonts={f.name for f in font_manager.fontManager.ttflist}
 for name in ['Malgun Gothic','AppleGothic','NanumGothic','Noto Sans CJK KR','Noto Sans CJK JP']:
  if name in fonts: plt.rcParams['font.family']=name; break

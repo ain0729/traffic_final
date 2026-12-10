@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent / 'data'
 accident_path = BASE / '한국도로교통공단_시도 시군구별 교통사고 통계_20251231 (1).csv'
 population_path = BASE / '101_DT_1B04006_Y_2025.csv'
 keys = ['시도', '시군구']

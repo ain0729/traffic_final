@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 import numpy as np
-P=Path(__file__).resolve().parent
+P=Path(__file__).resolve().parent.parent/'data'
 keys=['시도','시군구']; counts=['사고건수','사망자수','중상자수','경상자수','부상신고자수']
 a=pd.read_csv(P/'traffic_population_2025.csv'); d=pd.read_csv(P/'한국도로교통공단_일자별 시군구별 교통사고 통계_20251231.csv',encoding='cp949')
 assert not d.isna().any().any() and not d.duplicated(keys+['발생월','발생일']).any()

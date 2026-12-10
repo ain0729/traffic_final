@@ -3,7 +3,7 @@ from itertools import combinations
 import pandas as pd
 from scipy import stats
 from statsmodels.stats.multitest import multipletests
-P=Path(__file__).resolve().parent; T=P/'results'/'tables'; T.mkdir(parents=True,exist_ok=True)
+ROOT=Path(__file__).resolve().parent.parent; P=ROOT/'data'; T=ROOT/'results'/'tables'; T.mkdir(parents=True,exist_ok=True)
 a=pd.read_csv(P/'traffic_population_2025.csv'); n=pd.read_csv(P/'traffic_monthly_national_2025.csv'); d=pd.read_csv(P/'hypothesis4_daily.csv')
 def save(df,name): df.to_csv(T/f'{name}.csv',index=False,encoding='utf-8-sig'); print(name,'\n',df.to_string(index=False))
 a['지역']=a['시도']+' '+a['시군구']; cols=['총인구수','고령인구비율','사고건수','사망자수','사고율','치사율']

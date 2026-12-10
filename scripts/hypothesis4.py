@@ -5,7 +5,7 @@ from scipy import stats
 import statsmodels.formula.api as smf
 from statsmodels.stats.multitest import multipletests
 from itertools import combinations
-P=Path(__file__).resolve().parent
+P=Path(__file__).resolve().parent.parent/'data'
 raw=pd.read_csv(P/'한국도로교통공단_일자별 시군구별 교통사고 통계_20251231.csv',encoding='cp949')
 raw['date']=pd.to_datetime(dict(year=2025,month=raw['발생월'],day=raw['발생일']))
 d=raw.groupby('date')[['사고건수','사망자수']].sum().reindex(pd.date_range('2025-01-01','2025-12-31'),fill_value=0).rename(columns={'사고건수':'accidents','사망자수':'deaths'}).rename_axis('date').reset_index()
