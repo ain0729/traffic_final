@@ -1,0 +1,8 @@
+﻿factor,test,statistic,p
+month,Kruskal-Wallis,78.79057301701064,2.5272975064725244e-12
+month,OLS weekday adjusted HAC7 Wald,96.90212354762888,7.31728008806487e-16
+season,Kruskal-Wallis,41.718903865434456,4.602786347983976e-09
+season,OLS weekday adjusted HAC7 Wald,21.05883507556553,0.0001023554334135
+weekday,Kruskal-Wallis,142.03353699829887,3.730184485661292e-28
+month,Pearson Poisson deaths offset accidents,24.057118427890806,0.0124945324943092
+season,Pearson Poisson deaths offset accidents,10.554217487969323,0.0143975832180146
